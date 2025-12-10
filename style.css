@@ -1,6 +1,4 @@
-
-
- * {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -214,6 +212,7 @@ p { color: #ddd; font-size: 18px; letter-spacing: 1px; }
   transform: translateY(0) !important;
   transition: all 1.2s ease-out;
 }
+
 /* ===== END PAGE ===== */
 #endpage {
   position: relative;
@@ -292,4 +291,169 @@ p { color: #ddd; font-size: 18px; letter-spacing: 1px; }
   color: #ff00ff;
   font-weight: 700;
   text-shadow: 0 0 20px #ff00ff, 0 0 40px #00eaff;
+}
+
+/* =========================================================
+   RESPONSIVE STYLES (LAPTOP / TABLET)
+   ========================================================= */
+@media (max-width: 1200px) {
+  #nav {
+    height: auto;
+    padding: 10px 20px;
+  }
+
+  #nav h3 {
+    font-size: 20px;
+  }
+
+  #nav button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  #loop {
+    font-size: 60px;
+    top: 28%;
+  }
+
+  h1 {
+    font-size: 3.6vw;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  #page .c1,
+  #page .c2 {
+    font-size: 18px;
+  }
+}
+
+/* =========================================================
+   MOBILE / SMALL TABLETS (STACKED LAYOUT)
+   ========================================================= */
+@media (max-width: 768px) {
+  html, body {
+    font-size: 14px;
+  }
+
+  #nav {
+    padding: 8px 16px;
+  }
+
+  #nav h3 {
+    font-size: 16px;
+  }
+
+  #nav button {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+
+  /* Marquee text smaller so it fits better */
+  #loop {
+    top: 25%;
+    height: auto;
+    font-size: 36px;
+  }
+
+  #loop h1 {
+    text-shadow: 0 0 12px #00eaff, 0 0 30px #ff00ff;
+  }
+
+  /* Intro text: stack + center */
+  #page .c1,
+  #page .c2,
+  #page .s1,
+  #page .s2 {
+    position: static;
+    text-align: center;
+    margin: 10px 16px 0;
+    font-size: 14px;
+  }
+
+  #page .s1,
+  #page .s2 {
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+
+  /* Pages become flex-column centered */
+  #page1,
+  #page2,
+  #page3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 16px 40px;
+    text-align: center;
+  }
+
+  #page1 #right-text,
+  #page1 #left-text,
+  #page2 #text1,
+  #page2 #text2,
+  #page3 #text3 {
+    position: static;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  #page1 h1,
+  #page2 h1,
+  #page3 h1 {
+    font-size: 7vw;
+  }
+
+  /* End page fonts bigger on mobile */
+  #endpage h1 {
+    font-size: 6vw;
+  }
+
+  #endpage p {
+    font-size: 14px;
+  }
+
+  #endpage .designer {
+    position: static;
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  #endpage .designer h3 {
+    font-size: 14px;
+  }
+}
+
+/* =========================================================
+   EXTRA-SMALL PHONES
+   ========================================================= */
+@media (max-width: 480px) {
+  #nav h3 {
+    font-size: 14px;
+  }
+
+  #loop {
+    font-size: 28px;
+    top: 30%;
+  }
+
+  #page1,
+  #page2,
+  #page3 {
+    padding: 90px 12px 40px;
+  }
+
+  #page1 h1,
+  #page2 h1,
+  #page3 h1 {
+    font-size: 8vw;
+  }
+
+  #endpage h1 {
+    font-size: 7vw;
+    line-height: 1.2;
+  }
 }
